@@ -1,0 +1,20 @@
+# ====== Web 框架 ======
+fastapi>=0.110,<0.116
+uvicorn[standard]>=0.29
+
+# ====== ORM / DB ======
+sqlalchemy>=2.0,<2.1
+psycopg2-binary>=2.9
+
+# ====== 配置 ======
+pydantic>=2.6
+pydantic-settings>=2.2
+
+# ====== 数据处理 ======
+pandas>=2.0
+openpyxl>=3.1
+python-dateutil>=2.8
+
+# ====== 其他 ======
+python-multipart>=0.0.9   # 文件上传
+python-docx

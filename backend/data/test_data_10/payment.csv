@@ -1,0 +1,10 @@
+﻿transaction_id,contract_no,payment_no,payment_date,direction,payer_name,payee_name,amount,currency,payment_method
+TX-TEST-0001,CT-TEST-0001,PAY-TEST-0001,2025-02-05,receive,三栄商事株式会社,江苏恒瑞新材料有限公司,210000.00,USD,T/T
+TX-TEST-0002,CT-TEST-0002,PAY-TEST-0002,2025-03-14,receive,苏州精工机械有限公司,Bavaria Präzision GmbH,205000.00,USD,T/T
+TX-TEST-0003,CT-TEST-0003,PAY-TEST-0003,2025-04-12,receive,Nordwind Maschinenbau AG,宁波海天精密部件有限公司,200000.00,USD,T/T
+TX-TEST-0004,CT-TEST-0004,PAY-TEST-0004,2025-05-20,receive,Pacific Rim Metals Pte Ltd,无锡华光电子科技有限公司,195000.00,USD,T/T
+TX-TEST-0005,CT-TEST-0005,PAY-TEST-0005,2025-06-16,receive,Gulf Horizon FZE,东莞市锐达精密五金有限公司,190000.00,USD,T/T
+TX-TEST-0006,CT-TEST-0006,PAY-TEST-0006,2025-07-11,receive,Orchard Global Pte Ltd,台州恒力机电有限公司,185000.00,USD,T/T
+TX-TEST-0007,CT-TEST-0007,PAY-TEST-0007,2025-08-08,receive,Van Dijk Trading B.V.,青岛远洋化工有限公司,180000.00,USD,T/T
+TX-TEST-0009,CT-TEST-0009,PAY-TEST-0009,2025-10-15,receive,"Kyoto Seiko Co., Ltd.",深圳市联创精密模具有限公司,170000.00,USD,T/T
+TX-TEST-0010,CT-TEST-0010,PAY-TEST-0010,2025-11-05,receive,Maple Ridge Trading Inc.,佛山市顺德区金鹏家电有限公司,165000.00,USD,T/T

@@ -1,0 +1,21 @@
+contract_no,transaction_id,contract_date,customer_name,customer_country,supplier_name,supplier_country,amount,currency,product_desc,approval_status
+CT-2025-0001,TX2025-0001,2025-03-03,三栄商事株式会社,日本,江苏恒瑞新材料有限公司,中国,450000.00,USD,精密轴承套件 Precision Bearing Kit,approved
+CT-2025-0002,TX2025-0002,2025-03-12,苏州精工机械有限公司,中国,Bavaria Präzision GmbH,德国,380000.00,USD,数控机床主轴 CNC Spindle Unit,approved
+CT-2025-0003,TX2025-0003,2025-04-01,Lotus Textile Co. Ltd.,越南,浙江锦华纺织有限公司,中国,300000.00,USD,涤纶坯布 Polyester Grey Fabric,approved
+CT-2025-0004,TX2025-0004,2025-04-28,Amazonia Comercio Ltda,巴西,广东远洋电子有限公司,中国,520000.00,USD,消费电子配件 Consumer Electronic Parts,approved
+CT-2025-0005,TX2025-0005,2025-05-20,天津海联电子有限公司,中国,Sakura Precision K.K.,日本,260000.00,USD,光学镜头模组 Optical Lens Module,approved
+CT-2025-0006,TX2025-0006,2025-06-02,Hanul Trading Co. Ltd.,韩国,山东海通化工有限公司,中国,340000.00,USD,工业级环氧树脂 Epoxy Resin,approved
+CT-2025-0007,TX2025-0007,2025-06-25,Milano Tessuti S.r.l.,意大利,江苏恒瑞新材料有限公司,中国,480000.00,USD,功能性面料 Functional Fabric,approved
+CT-2025-0008,TX2025-0008,2025-07-12,青岛海诚化工有限公司,中国,Daewoo Materials Co. Ltd.,韩国,420000.00,USD,高纯度乙二醇 High-purity MEG,approved
+CT-2025-0009,TX2025-0009,2025-08-05,Southern Cross Mining Pty Ltd,澳大利亚,河南中原重工有限公司,中国,360000.00,USD,矿山机械备件 Mining Machinery Parts,approved
+CT-2025-0010,TX2025-0010,2025-08-26,Siam Agro Trading Co. Ltd.,泰国,广西绿源食品有限公司,中国,420000.00,USD,脱水蔬菜 Dehydrated Vegetables,approved
+CT-2025-0011,TX2025-0011,2025-09-15,Northgate Equipment Ltd.,加拿大,江苏恒瑞新材料有限公司,中国,380000.00,USD,工程机械配件 Construction Machinery Parts,approved
+CT-2025-0012,TX2025-0012,2025-04-25,Anadolu Makine A.Ş.,土耳其,浙江恒力机械有限公司,中国,520000.00,USD,液压泵组 Hydraulic Pump Unit,approved
+CT-2025-0013,TX2025-0013,2025-05-06,Nusantara Agri Pte Ltd,印度尼西亚,山东海通化工有限公司,中国,460000.00,USD,棕榈油加工助剂 Palm Oil Processing Aid,approved
+CT-2025-0014,TX2025-0014,2025-05-02,Nordwind Maschinenbau GmbH,德国,上海远洋机电设备有限公司,中国,2400000.00,USD,风电齿轮箱零部件 Wind Turbine Gearbox Parts,approved
+CT-2025-0015,TX2025-0015,2025-06-01,Van Dijk Trading B.V.,荷兰,江苏恒瑞新材料有限公司,中国,2000000.00,USD,光伏边框铝型材 PV Frame Aluminium Profile,approved
+CT-2025-0016,TX2025-0016,2025-06-20,Pacific Rim Metals Inc.,美国,宁波甬港金属材料有限公司,中国,1800000.00,USD,再生铝合金锭 Recycled Aluminium Alloy Ingot,approved
+CT-2025-0017,TX2025-0017,2025-06-16,华锦国际贸易（香港）有限公司,中国香港,华锦国际贸易（香港）有限公司,中国香港,610000.00,USD,电解铜 Electrolytic Copper,approved
+CT-2025-0018,TX2025-0018,2025-07-25,Visayas Trading Corp.,菲律宾,广东远洋电子有限公司,中国,100000.00,USD,电子元器件 Electronic Components,approved
+CT-2025-0019,TX2025-0019,2025-06-26,Orchard Global Pte Ltd,新加坡,上海远洋机电设备有限公司,中国,1600000.00,USD,船用柴油机配件 Marine Diesel Engine Parts,approved
+CT-2025-0020,TX2025-0020,2025-08-01,Gulf Horizon FZE,阿联酋,宁波甬港金属材料有限公司,中国,1500000.00,USD,转口铝锭 Entrepot Aluminium Ingot,approved

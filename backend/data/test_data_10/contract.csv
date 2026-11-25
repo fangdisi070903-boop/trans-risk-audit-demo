@@ -1,0 +1,11 @@
+﻿contract_no,transaction_id,contract_date,customer_name,customer_country,supplier_name,supplier_country,amount,currency,product_desc,approval_status
+CT-TEST-0001,TX-TEST-0001,2025-01-06,三栄商事株式会社,日本,江苏恒瑞新材料有限公司,中国,210000.00,USD,精密轴承套件 Precision Bearing Kit,approved
+CT-TEST-0002,TX-TEST-0002,2025-02-10,苏州精工机械有限公司,中国,Bavaria Präzision GmbH,德国,205000.00,USD,数控机床主轴 CNC Spindle Unit,approved
+CT-TEST-0003,TX-TEST-0003,2025-03-03,Nordwind Maschinenbau AG,德国,宁波海天精密部件有限公司,中国,200000.00,USD,液压泵总成 Hydraulic Pump Assembly,approved
+CT-TEST-0004,TX-TEST-0004,2025-04-07,Pacific Rim Metals Pte Ltd,新加坡,无锡华光电子科技有限公司,中国,195000.00,USD,工业传感器 Industrial Sensors,approved
+CT-TEST-0005,TX-TEST-0005,2025-05-06,Gulf Horizon FZE,阿联酋,东莞市锐达精密五金有限公司,中国,190000.00,USD,精密紧固件 Precision Fasteners,approved
+CT-TEST-0006,TX-TEST-0006,2025-06-02,Orchard Global Pte Ltd,新加坡,台州恒力机电有限公司,中国,185000.00,USD,电机定转子 Motor Stator & Rotor,approved
+CT-TEST-0007,TX-TEST-0007,2025-07-01,Van Dijk Trading B.V.,荷兰,青岛远洋化工有限公司,中国,180000.00,USD,工业润滑油 Industrial Lubricant,approved
+CT-TEST-0008,TX-TEST-0008,2025-08-04,Rheinland Technik GmbH,德国,常州鼎盛精工有限公司,中国,175000.00,USD,伺服驱动器 Servo Driver,approved
+CT-TEST-0009,TX-TEST-0009,2025-09-25,"Kyoto Seiko Co., Ltd.",日本,深圳市联创精密模具有限公司,中国,170000.00,USD,精密模具 Precision Mould,approved
+CT-TEST-0010,TX-TEST-0010,2025-10-06,Maple Ridge Trading Inc.,加拿大,佛山市顺德区金鹏家电有限公司,中国,165000.00,USD,商用咖啡机 Commercial Coffee Machine,approved

@@ -1,0 +1,77 @@
+services:
+  # ========== PostgreSQL ==========
+  postgres:
+    image: postgres:16-alpine
+    container_name: tradeaudit-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-tradeaudit}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-tradeaudit_pwd}
+      POSTGRES_DB: ${POSTGRES_DB:-tradeaudit}
+    # 生产环境不直接暴露到公网，容器间靠内部网络通信
+    # 如需本地调试可取消下一行注释
+    # ports:
+    #   - "${HOST_POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-tradeaudit} -d ${POSTGRES_DB:-tradeaudit}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+      start_period: 5s
+    networks:
+      - tradeaudit-net
+
+  # ========== FastAPI Backend ==========
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: tradeaudit-backend
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-postgresql+psycopg2://tradeaudit:tradeaudit_pwd@postgres:5432/tradeaudit}
+      BACKEND_PORT: ${BACKEND_PORT:-8000}
+      AUDIT_REPORT_TEMPLATE: /app/模板.docx
+    # 生产环境不直接暴露，走 Nginx 反向代理
+    volumes:
+      # 审计报告模板（从项目根挂载进容器）
+      - ./模板.docx:/app/模板.docx:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3).status==200 else 1)"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+    networks:
+      - tradeaudit-net
+
+  # ========== Vue3 Frontend (Nginx 生产镜像) ==========
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE_URL: ${VITE_API_BASE_URL:-/api/v1}
+    container_name: tradeaudit-frontend
+    restart: unless-stopped
+    ports:
+      - "${HOST_FRONTEND_PORT:-80}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - tradeaudit-net
+
+# ========== 持久化卷 ==========
+volumes:
+  postgres_data:
+
+# ========== 网络 ==========
+networks:
+  tradeaudit-net:
+    driver: bridge

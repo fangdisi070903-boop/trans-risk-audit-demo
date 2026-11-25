@@ -1,0 +1,10 @@
+﻿invoice_no,transaction_id,issue_date,issuer_name,receiver_name,amount,tax_amount,total_amount
+INV-TEST-0001,TX-TEST-0001,2025-01-20,江苏恒瑞新材料有限公司,三栄商事株式会社,185840.71,24159.29,210000.00
+INV-TEST-0002,TX-TEST-0002,2025-02-24,Bavaria Präzision GmbH,苏州精工机械有限公司,181415.93,23584.07,205000.00
+INV-TEST-0003,TX-TEST-0003,2025-03-17,宁波海天精密部件有限公司,Nordwind Maschinenbau AG,176991.15,23008.85,200000.00
+INV-TEST-0004,TX-TEST-0004,2025-04-22,无锡华光电子科技有限公司,Pacific Rim Metals Pte Ltd,172566.37,22433.63,195000.00
+INV-TEST-0005,TX-TEST-0005,2025-05-23,东莞市锐达精密五金有限公司,Gulf Horizon FZE,168141.59,21858.41,190000.00
+INV-TEST-0006,TX-TEST-0006,2025-06-16,台州恒力机电有限公司,Orchard Global Pte Ltd,163716.81,21283.19,185000.00
+INV-TEST-0007,TX-TEST-0007,2025-07-15,青岛远洋化工有限公司,Van Dijk Trading B.V.,159292.04,20707.96,180000.00
+INV-TEST-0009,TX-TEST-0009,2025-09-15,深圳市联创精密模具有限公司,"Kyoto Seiko Co., Ltd.",150442.48,19557.52,170000.00
+INV-TEST-0010,TX-TEST-0010,2025-10-20,佛山市顺德区金鹏家电有限公司,Maple Ridge Trading Inc.,116814.16,15185.84,132000.00
